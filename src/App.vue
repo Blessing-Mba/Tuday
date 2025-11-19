@@ -6,6 +6,7 @@
       <AboutUs />
       <Services />
       <ContactForm />
+      <LocationApp />
     </main>
     <AddressMap />
     <Footer />
@@ -19,6 +20,7 @@ import Home from './components/Home.vue'
 import Services from './components/Services.vue'
 import ContactForm from './components/ContactForm.vue'
 import AboutUs from './components/AboutUs.vue'
+import LocationApp from './components/LocationApp.vue'
 import AddressMap from './components/AddressMap.vue'
 
 export default {
@@ -30,6 +32,7 @@ export default {
     AboutUs,
     Services,
     ContactForm,
+    LocationApp,
     AddressMap
   }
 }

@@ -1,10 +1,10 @@
 <template>
   <section id="location" class="address-section">
     <div class="address-container">
-      <h2>Location</h2>
+      
       <div class="address-content">
         <div class="address-info">
-          <h3>Find Us At</h3>
+          <h3 class="address-sub">Find Us At</h3>
           <p class="address">
             95 Orphan Cres,<br>
             Accra, Ghana
@@ -150,4 +150,6 @@ h3 {
     height: 350px;
   }
 }
+.address-title{color:var(--accent);font-size:45px;text-align:center;margin-bottom:32px;font-weight:700;}
+.address-sub.gold{color:var(--accent);font-weight:700;}
 </style>

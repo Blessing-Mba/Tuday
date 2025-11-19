@@ -2,8 +2,8 @@
   <footer class="site-footer">
     <div class="container">
       <div class="col">
-        <div class="logo">Pamfection</div>
-        <div class="muted">Barber & Grooming</div>
+        <div class="logo gold">Tuday</div>
+        <div class="muted">Unisex Salon & Grooming</div>
       </div>
       <div class="col contact">
         <div>📍 123 Main Street, City</div>
@@ -15,7 +15,7 @@
         <a href="#">Facebook</a>
       </div>
     </div>
-    <div class="copyright">© Pamfection • All rights reserved</div>
+    <div class="copyright gold">© Tuday • All rights reserved</div>
   </footer>
 </template>
 
@@ -34,4 +34,6 @@ export default { name: 'AppFooter' }
 .social a + a{margin-left:12px}
 .copyright{max-width:1100px;margin:8px auto 0;padding:0 16px;color:#9ca3af;font-size:13px}
 @media (max-width:800px){.container{flex-direction:column;align-items:center;text-align:center}}
+.logo.gold{color:var(--accent);font-weight:900;font-size:22px;letter-spacing:1px;}
+.copyright.gold{color:var(--accent);font-weight:700;}
 </style>

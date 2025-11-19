@@ -2,15 +2,29 @@
   <section id="about" class="about-section">
     <div class="container">
       <div class="about-content">
-        <h2>WHERE STYLE MEETS MODERN SOPHISTICATION</h2>
-        
+      
         <div class="about-grid">
           <div class="about-text">
-            <p>Tuday is modern barbering studio redefining grooming with a blend of style, comfort, and precision. Designed for today's ladies and gentlemen, we offer a full range of premium services from classic and contemporary haircuts, shaving, dreadlockin and hairstyling to braiding, wig installations, manicures, pedicures, and rejuvenating spa treatments.</p>
+            <p>Tuday is a modern barbering studio redefining grooming with a blend of style, comfort, and precision. Designed for today's ladies and gentlemen, we offer a full range of premium services from classic and contemporary haircuts, shaving, dreadlocking, manicures, pedicures, and rejuvenating spa treatments.</p>
             <p>Every visit is a tailored experience, combining expert craftsmanship with a relaxing atmosphere to help you look sharp, feel confident, and unwind in style.</p>
-            
           </div>
-         
+        </div>
+        <div class="testimonials">
+          <h3 class="testimonials-title">What Our Clients Say</h3>
+          <div class="testimonial-list">
+            <div class="testimonial">
+              <p class="testimonial-text">“This was not just a haircut—it was a transformation. The team at Tuday sculpt masterpieces. I left feeling reborn!”</p>
+              <span class="testimonial-author">— Mark M.</span>
+            </div>
+            <div class="testimonial">
+              <p class="testimonial-text">“After a bad experience elsewhere, Tuday gave me the best cut I’ve had in years. Highly recommend!”</p>
+              <span class="testimonial-author">— Cody W.</span>
+            </div>
+            <div class="testimonial">
+              <p class="testimonial-text">“Consistent, professional, and always a chill atmosphere. I drive across town just for Tuday’s service.”</p>
+              <span class="testimonial-author">— Peter P.</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -138,4 +152,12 @@ h2 {
     margin-bottom: 32px;
   }
 }
+.about-title{color:var(--accent);font-size:45px;text-align:center;margin-bottom:16px;font-weight:700;}
+.about-lead{font-size:20px;color:var(--muted);text-align:center;margin-bottom:32px;}
+.testimonials{margin-top:48px;}
+.testimonials-title{color:var(--brand-dark);font-size:28px;text-align:center;margin-bottom:24px;font-weight:700;}
+.testimonial-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;}
+.testimonial{background:rgba(212,160,23,0.07);border-radius:8px;padding:24px;box-shadow:0 2px 12px rgba(0,0,0,0.06);}
+.testimonial-text{font-size:18px;color:var(--brand-dark);margin-bottom:12px;}
+.testimonial-author{font-size:16px;color:var(--muted);font-style:italic;}
 </style>
