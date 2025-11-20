@@ -1,12 +1,7 @@
 <template>
   <section class="location-section">
     <div class="location-grid extreme-right">
-      <div class="location-details">
-        <h2 class="location-title">Visit Tuday</h2>
-        <p class="address">123 Main Street, City, Country</p>
-        <p class="hours">Mon-Sat: 9am - 8pm<br>Sun: 10am - 6pm</p>
-        <p class="phone">Phone: +1 (555) 123-4567</p>
-      </div>
+      
       <div class="location-image"></div>
     </div>
   </section>
@@ -21,7 +16,7 @@ export default {
 <style scoped>
 .location-section {
   position: relative;
-  width: 100vw;
+  width: 100%;
   padding: 0;
   background: #fff;
   display: flex;
@@ -30,8 +25,8 @@ export default {
 }
 .location-grid {
   display: flex;
-  width: 100vw;
-  max-width: 100vw;
+  width: 100%;
+  max-width: 100%;
   min-height: 340px;
   box-shadow: 0 2px 16px rgba(0,0,0,0.07);
   border-radius: 16px;
@@ -43,7 +38,7 @@ export default {
   width: 70vw;
   min-width: 100vw;
   max-width: 70vw;
-  min-height: 340px;
+  min-height: 800px;
   background-image: url('@/assets/tudays  _72.jpg');
   background-size: cover;
   background-position: center right;
