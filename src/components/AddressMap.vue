@@ -150,6 +150,16 @@ h3 {
     height: 350px;
   }
 }
+@media (max-width:500px){
+  .address-section{padding:32px 0;}
+  .address-container{padding:0 4px;}
+  .address-content{gap:16px;}
+  .address-info{padding:0;}
+  .address{font-size:15px;}
+  .map-container{height:180px;}
+  h2{font-size:22px;margin-bottom:18px;}
+  h3{font-size:15px;margin-bottom:10px;}
+}
 .address-title{color:var(--accent);font-size:45px;text-align:center;margin-bottom:32px;font-weight:700;}
 .address-sub.gold{color:var(--accent);font-weight:700;}
 </style>

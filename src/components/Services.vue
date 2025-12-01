@@ -215,4 +215,14 @@ h3 {
     font-size: 14px;
   }
 }
+@media (max-width:500px){
+  .services-inner{padding:0 4px;}
+  .services-content{gap:1rem;}
+  .services-image{height:180px;min-height:120px;}
+  .service-list{max-width:100%;}
+  h2{font-size:24px;margin-bottom:24px;}
+  h3{font-size:18px;margin-bottom:18px;}
+  .service-name,.service-price{font-size:15px;}
+  .service-description{font-size:12px;padding-left:8px;}
+}
 </style>

@@ -86,4 +86,12 @@ export default {
 
 /* Backdrop that appears when menu is open (desktop) */
 .backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:50}
+@media (max-width:600px){
+  .site-header{padding:8px 0;}
+  .container{padding:0 6px;}
+  .brand{margin-left:0;}
+  .logo-img{height:48px;}
+  .menu-btn{right:8px;width:32px;height:32px;}
+  .nav.open a{font-size:18px;padding:10px 12px;}
+}
 </style>

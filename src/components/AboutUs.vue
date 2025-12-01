@@ -160,4 +160,13 @@ h2 {
 .testimonial{background:rgba(212,160,23,0.07);border-radius:8px;padding:24px;box-shadow:0 2px 12px rgba(0,0,0,0.06);}
 .testimonial-text{font-size:18px;color:var(--brand-dark);margin-bottom:12px;}
 .testimonial-author{font-size:16px;color:var(--muted);font-style:italic;}
+@media (max-width:500px){
+  .about-section{padding:32px 0;}
+  .container{padding:0 4px;}
+  .about-text p{font-size:16px;line-height:24px;}
+  .testimonials-title{font-size:18px;margin-bottom:12px;}
+  .testimonial-list{gap:12px;}
+  .testimonial-text{font-size:14px;}
+  .testimonial-author{font-size:12px;}
+}
 </style>

@@ -31,4 +31,10 @@ background-size:cover;background-position:center;border-radius:4px;overflow:hidd
 .btn.primary{background:#ff0000;color:var(--brand-dark);font-weight:700}
 .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.25);color:#fff}
 @media (max-width:800px){.hero{height:52vh}.hero-content h1{font-size:28px}}
+@media (max-width:500px){
+  .hero-content{padding:24px 4px;}
+  .hero-title{font-size:32px;}
+  .ctas{flex-direction:column;gap:8px;}
+  .btn{width:100%;font-size:16px;padding:10px 0;}
+}
 </style>

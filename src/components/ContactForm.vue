@@ -131,5 +131,12 @@ input:focus, textarea:focus {
     flex-direction: column;
     gap: 12px;
   }
+  @media (max-width:400px){
+    .contact-title{font-size:22px;margin-bottom:18px;}
+    .contact-form-grid{gap:12px;}
+    .form-group label{font-size:13px;margin-bottom:4px;}
+    input, textarea{font-size:14px;padding:8px 8px;}
+    .submit-btn{font-size:15px;padding:10px 0;}
+  }
 }
 </style>

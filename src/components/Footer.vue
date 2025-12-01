@@ -36,4 +36,11 @@ export default { name: 'AppFooter' }
 @media (max-width:800px){.container{flex-direction:column;align-items:center;text-align:center}}
 .logo.gold{color:var(--accent);font-weight:900;font-size:22px;letter-spacing:1px;}
 .copyright.gold{color:var(--accent);font-weight:700;}
+@media (max-width:600px){
+  .site-footer{padding:18px 0;}
+  .container{padding:0 8px;gap:10px;}
+  .col{align-items:center;text-align:center;}
+  .logo.gold{font-size:18px;}
+  .copyright{font-size:11px;padding:0 8px;}
+}
 </style>

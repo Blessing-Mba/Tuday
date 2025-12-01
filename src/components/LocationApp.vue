@@ -114,4 +114,9 @@ export default {
     margin-bottom: 6px;
   }
 }
+@media (max-width:400px){
+  .location-section{padding:8px 0;}
+  .location-details{padding:8px 4px;font-size:13px;}
+  .location-image{height:120px;min-height:80px;}
+}
 </style>
